@@ -100,3 +100,13 @@ Set `PLAYWRIGHT_CHANNEL=msedge` to use a local installation of Microsoft Edge in
 ## License
 
 [MIT](https://github.com/zanllp/moss-switch/blob/main/LICENSE)
+
+## Design inspiration
+
+Moss Switch grew out of a video on Douyin. The switch had a drop of water for a thumb and a strip of moss for a track. Turning it on felt like watering a tiny garden.
+
+In the [live demo](https://zanllp.github.io/moss-switch/), turn the switch off, then drag the drop halfway to the right. Behind it, the moss turns green and the daisies open. The grass ahead is still dry.
+
+<img src="https://raw.githubusercontent.com/zanllp/moss-switch/main/docs/douyin-reference.png" width="480" alt="A switch in a Douyin video with daisies growing on moss and a clear drop of water on the right">
+
+*Screenshot from the Douyin video, included for reference only. The component draws the garden and water in real time with WebGL 2.*
