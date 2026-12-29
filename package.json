@@ -1,0 +1,58 @@
+{
+  "name": "moss-switch",
+  "version": "1.0.0",
+  "description": "A WebGL garden switch with a refracting water drop, growing moss and wildflowers. Web Component, React and Vue 3.",
+  "author": "zanllp",
+  "license": "MIT",
+  "homepage": "https://zanllp.github.io/moss-switch/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zanllp/moss-switch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zanllp/moss-switch/issues"
+  },
+  "keywords": ["switch", "toggle", "web-component", "webgl", "react", "vue", "vue3", "procedural", "moss"],
+  "type": "module",
+  "main": "./moss-switch.js",
+  "types": "./moss-switch.d.ts",
+  "exports": {
+    ".": {
+      "types": "./moss-switch.d.ts",
+      "default": "./moss-switch.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "default": "./dist/vue.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": ["./moss-switch.js"],
+  "files": ["moss-switch.js", "moss-switch.d.ts", "dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": "^3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": { "optional": true },
+    "vue": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "~5.9.3",
+    "vue": "^3.5.48"
+  }
+}
