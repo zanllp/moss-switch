@@ -90,6 +90,6 @@ npm test
 
 在[演示页](https://zanllp.github.io/moss-switch/)里，先关掉开关，再把水滴往右拖到一半。水滴滑过的地方，苔藓已经返绿，雏菊也开了。前方的草还是枯黄的。
 
-<img src="./docs/douyin-reference.png" width="480" alt="抖音作者 @高亮一下 sorghum 的视频完整截图，水滴左侧的苔藓上开着雏菊，右侧的草仍然枯黄">
+<img src="https://raw.githubusercontent.com/zanllp/moss-switch/refs/heads/main/docs/douyin-reference.png" width="480" alt="抖音作者 @高亮一下 sorghum 的视频完整截图，水滴左侧的苔藓上开着雏菊，右侧的草仍然枯黄">
 
 *上图为抖音视频的完整截图，仅作设计参考。组件中的花草和水滴均由 WebGL 2 实时绘制。*
